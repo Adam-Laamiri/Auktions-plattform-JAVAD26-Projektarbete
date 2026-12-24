@@ -8,6 +8,7 @@ public class Main {
         System.out.println("Press B. to see your profile");
         System.out.println("Press C. to exit!");
 
+
         Scanner scanner = new Scanner(System.in);
         String choice = scanner.nextLine().toUpperCase();
 
